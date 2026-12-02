@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" fill="none">
+  <defs>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f44336"/>
+      <stop offset="1" stop-color="#a90f23"/>
+    </linearGradient>
+    <linearGradient id="sleigh" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ef2f35"/>
+      <stop offset="1" stop-color="#9c1023"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff1a8"/>
+      <stop offset=".48" stop-color="#e8a82d"/>
+      <stop offset="1" stop-color="#9e5a13"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d9e3ed"/>
+    </linearGradient>
+    <linearGradient id="reindeer" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bd7641"/>
+      <stop offset="1" stop-color="#754128"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <symbol id="deer" viewBox="0 0 250 270">
+      <ellipse cx="105" cy="155" rx="68" ry="42" fill="url(#reindeer)"/>
+      <path d="M139 151c17-35 22-69 45-84l28 22c-11 20-16 45-14 77l-35 27z" fill="url(#reindeer)"/>
+      <ellipse cx="207" cy="79" rx="29" ry="24" transform="rotate(-17 207 79)" fill="#a66338"/>
+      <path d="M222 82c17-4 24 5 19 14-7 12-24 8-34 2z" fill="#e6b18a"/>
+      <ellipse cx="238" cy="94" rx="8" ry="6" fill="#b41e2b"/>
+      <circle cx="214" cy="72" r="3.5" fill="#201914"/>
+      <path d="M199 58c-4-24-21-26-26-42m27 43c9-22 8-35 4-49m-5 34c-18-8-28-18-31-31m38 24c17-9 24-19 27-32m-28 43c19-1 30-7 38-17" stroke="#9b6b32" stroke-width="8" stroke-linecap="round"/>
+      <path d="M67 184 56 239m39-41 4 48m47-53 20 47m-3-69 31 34" stroke="#754128" stroke-width="16" stroke-linecap="round"/>
+      <path d="m48 241 17 1m27 6 18 1m47-4 16-2m20-14 17 4" stroke="#34261e" stroke-width="9" stroke-linecap="round"/>
+      <path d="M74 119c31-20 61-19 85-3m-108 58c15 13 32 19 54 21" stroke="#e9b46b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M169 102c-31 34-48 54-57 86" stroke="#e9b46b" stroke-width="5"/>
+      <path d="M160 111c-23 27-32 48-38 71" stroke="#f1d291" stroke-width="2"/>
+      <path d="M206 106c7 5 14 6 22 4" stroke="#6e3927" stroke-width="3" stroke-linecap="round"/>
+      <path d="M190 61 184 48m22 13 1-16m13 13 13-7" stroke="#e5c27b" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+
+  <g filter="url(#soft-shadow)">
+    <g transform="translate(540 0)">
+      <use href="#deer" x="28" y="112" width="222" height="240"/>
+      <use href="#deer" x="224" y="77" width="240" height="260"/>
+      <use href="#deer" x="432" y="104" width="220" height="238"/>
+    </g>
+    <path d="M435 232c82-17 163-26 267-26m-276 49c167-17 319-61 463-61m-474 84c186 19 440-16 578-68" stroke="#c58c38" stroke-width="5"/>
+    <path d="M435 229c82-17 163-26 267-26m-276 49c167-17 319-61 463-61m-474 84c186 19 440-16 578-68" stroke="#fff0c1" stroke-width="1.7"/>
+
+    <g transform="translate(-660 0)">
+    <path d="M722 296c76-32 195-30 297-5l-20 54H775c-33-8-52-22-53-49Z" fill="url(#sleigh)" stroke="#7f1821" stroke-width="5"/>
+    <path d="M727 293c79-40 185-42 295-11l-3 23c-116-24-207-21-288 13z" fill="#f65b4b"/>
+    <path d="M760 343c94 28 191 33 288 1 36-12 58-5 62 8 5 17-17 30-48 36-104 20-216 8-310-22-23-8-36-17-33-28 3-10 19-4 41 5Z" stroke="url(#gold)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M782 359c113 34 222 34 326-1" stroke="#fff0b0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M754 280c18-42 45-63 81-63h129c32 0 55 15 68 42l-16 22c-89-22-188-18-262 9Z" fill="#8b1825" stroke="url(#gold)" stroke-width="8"/>
+    <path d="M815 214v70m29-70v70m120-67v64" stroke="#eab64d" stroke-width="5"/>
+
+    <path d="M906 264c-6-44 12-75 45-86 30-10 58 8 62 42l-13 51z" fill="url(#coat)" stroke="#8f1323" stroke-width="4"/>
+    <path d="M901 257c24 8 58 11 105 0l11 18c-39 16-85 15-121 2z" fill="url(#fur)"/>
+    <path d="M922 254v-26c0-28 16-47 41-47 26 0 42 21 41 48l-4 30c-19 14-56 13-78-5Z" fill="url(#coat)"/>
+    <path d="M934 253c17 10 43 12 65 1v13c-22 11-48 10-66-1z" fill="#282522"/>
+    <path d="M954 260v-12m27 14v-14" stroke="#f3c448" stroke-width="7"/>
+    <circle cx="969" cy="139" r="43" fill="#f2bd91"/>
+    <path d="M933 143c3 39 15 58 37 63 26-4 40-28 43-59-19 10-58 9-80-4Z" fill="url(#fur)"/>
+    <path d="M948 134c4-5 10-5 15 0m18 0c5-5 11-5 15 0" stroke="#473029" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="957" cy="137" r="3" fill="#241a18"/>
+    <circle cx="988" cy="137" r="3" fill="#241a18"/>
+    <ellipse cx="973" cy="150" rx="8" ry="6" fill="#d88471"/>
+    <path d="M947 100c4-27 21-40 46-37 18 3 31 16 31 34-25 16-51 17-77 3Z" fill="url(#coat)"/>
+    <path d="M947 100c24 12 52 12 77-3l11 15c-27 19-61 20-91 4z" fill="url(#fur)"/>
+    <path d="M992 66c8-20 24-22 33-14 7 8 2 21-8 29" fill="#c72130"/>
+    <circle cx="1021" cy="57" r="12" fill="url(#fur)"/>
+    <path d="M911 219c-19-9-33-22-43-42m43 42-16-3" stroke="url(#coat)" stroke-width="17" stroke-linecap="round"/>
+    <circle cx="865" cy="176" r="11" fill="url(#fur)"/>
+
+    <path d="M1043 215c25-26 48-44 77-51m-77 51c36-5 61 6 85 25" stroke="#a56d29" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1060 182c16-16 28-23 44-27m-43 42c27-2 41 3 59 12" stroke="#f2c65f" stroke-width="2" stroke-linecap="round"/>
+
+    <path d="M782 196l5-12 5 12 12 5-12 5-5 12-5-12-12-5zM691 121l4-9 4 9 9 4-9 4-4 9-4-9-9-4zM1082 112l5-11 5 11 11 5-11 5-5 11-5-11-11-5z" fill="#ffe58b"/>
+    </g>
+  </g>
+</svg>
